@@ -19,3 +19,6 @@ __pycache__/
 *.sqlite3
 logs/
 *.log
+
+# Локальные выгрузки
+/database/*.csv
